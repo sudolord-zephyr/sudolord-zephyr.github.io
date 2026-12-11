@@ -31,10 +31,10 @@
     [main.params]
         icon = "user"
 
-# 社交链接（部署前可改成自己的主页）
+# 社交链接
 [[social]]
     identifier = "github"
     name = "GitHub"
-    url = "https://github.com/"
+    url = "https://github.com/sudolord-zephyr"
     [social.params]
         icon = "brand-github"

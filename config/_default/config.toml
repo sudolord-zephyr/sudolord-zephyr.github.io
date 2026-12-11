@@ -1,6 +1,6 @@
 # 站点基础配置
 # 部署时 GitHub Actions 会用 configure-pages 输出的地址覆盖 baseURL
-baseurl = "https://example.github.io/"
+baseurl = "https://sudolord-zephyr.github.io/"
 title = "SparkCTF Blog"
 locale = "zh-CN"
 defaultContentLanguage = "zh-cn"

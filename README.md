@@ -2,6 +2,9 @@
 
 个人 CTF 与安全学习博客，基于 [Hugo](https://gohugo.io/) + [Hugo Theme Stack](https://github.com/CaiJimmy/hugo-theme-stack) 构建，托管在 GitHub Pages。
 
+- 线上地址：https://sudolord-zephyr.github.io/
+- GitHub 仓库：https://github.com/sudolord-zephyr/sudolord-zephyr.github.io
+
 当前首篇文章：[SparkCTF 2026 Writeup](content/post/sparkctf2026-writeup/index.md)
 
 ## 本地预览

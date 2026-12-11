@@ -28,7 +28,7 @@ from datetime import datetime
 
 FRONT_MATTER = """---
 title: "SparkCTF 2026 Writeup"
-description: "SparkCTF 2026 全方向题解：Crypto、Re、Misc、Web、Pwn。"
+description: "SparkCTF 2026 个人题解：只记录我做出来的题目。"
 date: 2026-11-08 22:48:00 +0800
 slug: sparkctf2026-writeup
 categories:
@@ -41,7 +41,7 @@ math: true
 draft: false
 ---
 
-> 这是一份 SparkCTF 2026 的完整 writeup，覆盖 Crypto、Re、Misc、Web、Pwn 五个方向。
+> 这是一份 SparkCTF 2026 的 writeup，只记录我做出来的题目。
 > 内容按方向整理，包含题目分析、解题思路与完整 exp。
 
 """

@@ -1,0 +1,40 @@
+# 主菜单
+[[main]]
+    identifier = "home"
+    name = "首页"
+    url = "/"
+    weight = 1
+    [main.params]
+        icon = "home"
+
+[[main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 2
+    [main.params]
+        icon = "archives"
+
+[[main]]
+    identifier = "search"
+    name = "搜索"
+    url = "/search/"
+    weight = 3
+    [main.params]
+        icon = "search"
+
+[[main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 4
+    [main.params]
+        icon = "user"
+
+# 社交链接（部署前可改成自己的主页）
+[[social]]
+    identifier = "github"
+    name = "GitHub"
+    url = "https://github.com/"
+    [social.params]
+        icon = "brand-github"

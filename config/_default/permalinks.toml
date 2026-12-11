@@ -1,0 +1,3 @@
+# URL 结构
+post = "/p/:slug/"
+page = "/:slug/"

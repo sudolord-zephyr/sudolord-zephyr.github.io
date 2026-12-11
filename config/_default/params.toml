@@ -1,0 +1,58 @@
+# Hugo Theme Stack 参数
+mainSections = ["post"]
+rssFullContent = true
+favicon = "img/favicon.png"
+
+SortBy = "default"
+
+[footer]
+    since = 2026
+    customText = ""
+
+[dateFormat]
+    published = "2006-01-02"
+    lastUpdated = "2006-01-02"
+
+[sidebar]
+    emoji = "🛡️"
+    subtitle = "记录 CTF 与安全学习，保持好奇。"
+    avatar = "img/avatar.png"
+
+[article]
+    headingAnchor = true
+    math = false          # 文章 front matter 里单独开启
+    toc = true
+    readingTime = true
+
+    [article.list]
+        showTags = true
+
+    [article.license]
+        enabled = false
+        default = "CC BY-NC-SA 4.0"
+
+[widgets]
+    homepage = [
+        { type = "search" },
+        { type = "archives", params = { limit = 5 } },
+        { type = "categories", params = { limit = 10 } },
+        { type = "tag-cloud", params = { limit = 20 } },
+    ]
+    page = [
+        { type = "toc" },
+    ]
+
+[opengraph.twitter]
+    site = ""
+    card = "summary_large_image"
+
+[colorScheme]
+    toggle = true
+    default = "auto"
+
+[cookies]
+    enabled = false
+
+[comments]
+    enabled = false
+    provider = "disqus"

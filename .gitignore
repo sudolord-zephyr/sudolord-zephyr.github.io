@@ -1,0 +1,19 @@
+# Hugo build output
+public/
+resources/_gen/
+.hugo_build.lock
+assets/jsconfig.json
+
+# Local tools
+.tools/
+
+# Temp / analysis
+.tmp/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

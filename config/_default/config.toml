@@ -1,0 +1,23 @@
+# 站点基础配置
+# 部署时 GitHub Actions 会用 configure-pages 输出的地址覆盖 baseURL
+baseurl = "https://example.github.io/"
+title = "SparkCTF Blog"
+locale = "zh-CN"
+defaultContentLanguage = "zh-cn"
+
+theme = "hugo-theme-stack"
+
+# 中文摘要 / 字数统计
+hasCJKLanguage = true
+
+# 生成 robots.txt
+enableRobotsTXT = true
+
+[pagination]
+    pagerSize = 5
+
+[server]
+    port = 1313
+
+[params]
+    description = "CTF writeup 与安全学习笔记"

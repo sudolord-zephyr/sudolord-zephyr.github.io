@@ -19,6 +19,12 @@
     color: #f8fafc;
 }
 
+.home-hero--minimal {
+    min-height: 240px;
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
 .home-hero::before {
     content: "";
     position: absolute;

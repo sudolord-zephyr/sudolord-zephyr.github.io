@@ -94,9 +94,9 @@
 
 - [x] T030 [P] 按 `quickstart.md` 执行全站验收，记录 404/断链清单并清零
 - [x] T031 [P] 完善 `README.md`（本地预览、目录结构、换主题/换域名说明）
-- [ ] T032 创建 GitHub 仓库（`<username>.github.io` 或项目仓库），推送 `main` 分支
-- [ ] T033 在仓库 Settings → Pages 选择 GitHub Actions，确认首次部署成功
-- [ ] T034 线上验收：首页、文章页、搜索、RSS、移动端全部通过
+- [x] T032 创建 GitHub 仓库（`<username>.github.io` 或项目仓库），推送 `main` 分支
+- [x] T033 在仓库 Settings → Pages 选择 GitHub Actions，确认首次部署成功
+- [x] T034 线上验收：首页、文章页、搜索、RSS、移动端全部通过
 
 ---
 

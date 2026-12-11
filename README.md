@@ -1,4 +1,4 @@
-# SparkCTF Blog
+# Lord
 
 个人 CTF 与安全学习博客，基于 [Hugo](https://gohugo.io/) + [Hugo Theme Stack](https://github.com/CaiJimmy/hugo-theme-stack) 构建，托管在 GitHub Pages。
 

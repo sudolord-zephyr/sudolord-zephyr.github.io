@@ -72,10 +72,9 @@
     if (!reduceMotion && "IntersectionObserver" in window) {
         var targets = document.querySelectorAll(
             ".article-list article, .widget, .article-header, " +
-            ".article-content > p, .article-content > h2, .article-content > h3, " +
             ".article-content > .highlight, .article-content > table, " +
             ".article-content > blockquote, .article-content > figure, " +
-            ".article-content > img, .article-content > ul, .article-content > ol"
+            ".article-content > img"
         );
         if (targets.length) {
             var observer = new IntersectionObserver(function (entries) {

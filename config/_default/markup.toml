@@ -8,7 +8,7 @@
     # KaTeX 数学公式分隔符
     [goldmark.extensions.passthrough.delimiters]
         block = [['\[', '\]'], ['$$', '$$']]
-        inline = [['\(', '\)']]
+        inline = [['\(', '\)'], ['$', '$']]
 
 [tableOfContents]
     endLevel = 4

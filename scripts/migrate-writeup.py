@@ -78,6 +78,11 @@ def fix_known_fence_issue(text: str) -> tuple[str, bool]:
     return text, False
 
 
+def convert_single_dollar_display(text: str) -> str:
+    """Convert standalone ``$...$`` lines into display math ``$$...$$``."""
+    return re.sub(r"(?m)^\$([^$\n]+)\$\s*$", lambda m: "$$" + m.group(1) + "$$", text)
+
+
 def fix_html_fence_boundary(text: str) -> str:
     """Ensure a blank line after raw HTML blocks.
 
@@ -100,6 +105,7 @@ def main() -> int:
 
     source = source.replace("\r\n", "\n")
     source = fix_html_fence_boundary(source)
+    source = convert_single_dollar_display(source)
     source, fence_fixed = fix_known_fence_issue(source)
 
     refs = IMAGE_EMBED.findall(source)

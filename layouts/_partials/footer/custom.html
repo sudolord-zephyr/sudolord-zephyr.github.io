@@ -30,6 +30,12 @@
         });
     }
 
+    /* Cover images on cards should not flash blank while lazy-loading. */
+    Array.prototype.forEach.call(
+        document.querySelectorAll(".article-list article .article-image img"),
+        function (img) { img.loading = "eager"; }
+    );
+
     /* Reading progress bar (article pages only). */
     if (document.body.classList.contains("article-page")) {
         var progress = document.createElement("div");

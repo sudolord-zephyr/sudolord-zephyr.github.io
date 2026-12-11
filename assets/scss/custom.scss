@@ -118,10 +118,11 @@ body::before {
    3. Sidebar & navigation
    -------------------------------------------------------------------------- */
 @media (min-width: 1024px) {
-    .left-sidebar {
+    .sidebar.left-sidebar {
         top: 24px;
         align-self: flex-start;
-        max-height: calc(100vh - 48px);
+        margin-top: var(--main-top-padding);
+        max-height: calc(100vh - var(--main-top-padding) - 24px);
         padding: 24px 18px;
         border-radius: 30px;
         background: rgba(255, 255, 255, 0.55);
@@ -132,7 +133,7 @@ body::before {
         overflow-y: auto;
     }
 
-    [data-scheme="dark"] .left-sidebar {
+    [data-scheme="dark"] .sidebar.left-sidebar {
         background: rgba(15, 23, 42, 0.5);
         border-color: rgba(148, 163, 184, 0.12);
         box-shadow: 0 18px 60px -36px rgba(0, 0, 0, 0.7);

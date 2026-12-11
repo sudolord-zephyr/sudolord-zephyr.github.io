@@ -31,6 +31,9 @@ SortBy = "default"
         enabled = false
         default = "CC BY-NC-SA 4.0"
 
+[home]
+    intro = "长期记录 CTF 竞赛、安全研究与技术学习。SparkCTF 2026 题解只是开始，更多内容会慢慢写下来。"
+
 [widgets]
     homepage = [
         { type = "search" },

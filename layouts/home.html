@@ -1,0 +1,69 @@
+{{ define "main" }}
+    <section class="home-hero">
+        <div class="home-hero-glow home-hero-glow--blue"></div>
+        <div class="home-hero-glow home-hero-glow--violet"></div>
+        <div class="home-hero-content">
+            <p class="home-hero-eyebrow">{{ .Site.Title }} · NOTES &amp; WRITEUPS</p>
+            <h1 class="home-hero-title">{{ .Site.Params.sidebar.subtitle }}</h1>
+            <p class="home-hero-description">
+                {{- with .Site.Params.home.intro -}}
+                    {{ . }}
+                {{- else -}}
+                    长期记录 CTF 竞赛、安全研究与技术学习。SparkCTF 2026 题解只是开始，更多内容会慢慢写下来。
+                {{- end -}}
+            </p>
+            <div class="home-hero-actions">
+                <a class="home-button home-button--primary" href="#latest">阅读最新文章</a>
+                <a class="home-button" href="{{ "/about/" | relURL }}">关于本站</a>
+            </div>
+        </div>
+        <div class="home-hero-side">
+            <span class="home-hero-mark">L</span>
+            <span class="home-hero-side-text">CTF<br>SECURITY<br>NOTES</span>
+        </div>
+    </section>
+
+    <section class="home-section home-topics">
+        <div class="home-section-heading">
+            <h2>内容方向</h2>
+            <span>长期更新</span>
+        </div>
+        <div class="home-topic-grid">
+            <div class="home-topic-card">
+                <span class="home-topic-icon">🏴</span>
+                <h3>CTF Writeups</h3>
+                <p>比赛题解、复现过程与解题技巧</p>
+            </div>
+            <div class="home-topic-card">
+                <span class="home-topic-icon">🛡️</span>
+                <h3>安全研究</h3>
+                <p>漏洞分析、工具使用与防御实践</p>
+            </div>
+            <div class="home-topic-card">
+                <span class="home-topic-icon">📝</span>
+                <h3>学习随笔</h3>
+                <p>技术笔记、读书与日常思考</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-latest" id="latest">
+        <div class="home-section-heading">
+            <h2>最新文章</h2>
+            <a href="{{ "/archives/" | relURL }}">全部文章 →</a>
+        </div>
+        {{- $paginator := partial "helper/paginator.html" . -}}
+        <section class="article-list">
+            {{ range $index, $element := $paginator.Pages }}
+                {{ partial "article-list/default" . }}
+            {{ end }}
+        </section>
+        {{- partial "pagination.html" . -}}
+    </section>
+
+    {{- partial "footer/footer" . -}}
+{{ end }}
+
+{{ define "right-sidebar" }}
+    {{ partial "sidebar/right.html" (dict "Context" . "Scope" "homepage") }}
+{{ end }}

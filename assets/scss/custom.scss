@@ -535,6 +535,28 @@ body::before {
     font-weight: 800;
 }
 
+/* Keep top-level TOC numbering continuous even when Hugo splits the <ol>
+   after long nested sections. */
+.toc-nav {
+    counter-reset: toc-section;
+}
+
+.toc-nav > ol {
+    counter-reset: none;
+}
+
+.toc-nav > ol > li {
+    counter-increment: toc-section;
+}
+
+.toc-nav > ol > li > a:first-of-type::before {
+    content: counter(toc-section) ". " !important;
+}
+
+.toc-nav li:empty {
+    display: none;
+}
+
 .toc-nav li.active-class > a {
     border-left-color: transparent !important;
     background: linear-gradient(90deg, rgba(56, 189, 248, 0.14), rgba(168, 85, 247, 0.1));

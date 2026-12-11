@@ -84,7 +84,13 @@
             Array.prototype.forEach.call(targets, function (el, index) {
                 el.classList.add("reveal");
                 el.style.transitionDelay = Math.min(index * 18, 120) + "ms";
-                observer.observe(el);
+                // Above-the-fold content appears immediately; only below-fold
+                // elements wait for the observer.
+                if (el.getBoundingClientRect().top < window.innerHeight * 0.92) {
+                    el.classList.add("is-visible");
+                } else {
+                    observer.observe(el);
+                }
             });
         }
     }
